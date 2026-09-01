@@ -1,6 +1,6 @@
 # 武数就读指南
 
-武汉大学数学与统计学院就读指南，由一些学长学姐撰写（22级 ~ 24级），参与人员详情见 PDF 最后。
+武汉大学数学与统计学院就读指南，由一些学长学姐撰写（22级 ~ 24级）。
 > 说明：这是第一版初步整理，尚未完全完工；目前仍缺少新版培养方案、推免相关细节等内容，后续会继续补充和修正。
 
 ## 内容概览
@@ -15,7 +15,7 @@
 ## 参与者（按首字母排序）
 
 - 主编：Black-tech, miracle
-- 参与：Arcueid、Celine、cmc爱好者、cristiano、Haozhe、Henry Wu、Hikari、Kkiruboom、miracle_zhang、monody、Nameless、oz、rgmm、Serendipity、ShaySHEN、Sillhomer、sky-Freedom、WeinCat、William Loren、xy、xyc、岛屿狂想家、某学不会数学的邦布帕鲁、数学学会了么你、我想静静、小派、项家威
+- 参与：Arcueid、Celine、cmc爱好者、cristiano、倒霉熊、Haozhe、Henry Wu、Hikari、Kkiruboom、miracle_zhang、monody、Nameless、oz、rgmm、Serendipity、ShaySHEN、Sillhomer、sky-Freedom、WeinCat、William Loren、xy、xyc、岛屿狂想家、某学不会数学的邦布帕鲁、数学学会了么你、我想静静、小派、项家威
 
 ## 贡献
 
