@@ -12,6 +12,11 @@
 
 补充：基础数学和应用数学不一定非要分开看，很多内容本来就是相互交叉、彼此支撑的，放在一起看往往更容易建立整体理解。
 
+## 参与者（按首字母排序）
+
+- 主编：Black-tech, miracle
+- 参与：Arcueid、Celine、cmc爱好者、cristiano、Haozhe、Henry Wu、Hikari、Kkiruboom、miracle_zhang、monody、Nameless、oz、rgmm、Serendipity、ShaySHEN、Sillhomer、sky-Freedom、WeinCat、William Loren、xy、xyc、岛屿狂想家、某学不会数学的邦布帕鲁、数学学会了么你、我想静静、小派、项家威
+
 ## 贡献
 
 欢迎补充和修正！如有建议或勘误，请联系项目维护人员。
