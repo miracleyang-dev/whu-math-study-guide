@@ -27,6 +27,7 @@
 *.gls
 *.ist
 *.xdy
+*.xdv
 
 # Editor and OS files
 .DS_Store
